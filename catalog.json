@@ -1,11 +1,14 @@
 {
   "schema": 1,
-  "version": "2026-11-30",
-  "verified": "2026-11-30",
+  "version": "2026-12-07",
+  "verified": "2026-12-07",
   "notes": "Tassi annui lordi. Fonti: poste.it, buonielibretti.poste.it, postevita.poste.it, cdp.it. Solo dati pubblici dei prodotti: nessun dato personale.",
   "sources": [
     "https://www.cdp.it/internet/public/cms/documents/Avviso-in-GU-del-22-settembre-2026.pdf",
     "https://www.cdp.it/internet/public/cms/documents/Avviso-in-GU-del-29-settembre-2026.pdf",
+    "https://www.media.poste.it/7de26f26-6fd7-420c-a44e-bcb938b11081/file/avviso-17novembre2026-buonorinnovaprima3x4premio",
+    "https://risparmiopostaleonline.poste.it/rpol/pages/files/FI_Smart_adesionionline.pdf",
+    "https://www.media.poste.it/2ddec4bf-3271-4ee0-ac80-a99db70e24fd/file/buoni-premium-4-anni-scheda-sintesi-TF004A261117",
     "https://www.media.poste.it/063fb346-ebb7-4bea-8d11-eff5764af050/file/fi-TF004A261117",
     "https://www.media.poste.it/cc87c26b-5e2d-4c11-99b7-844fa4ca1804/file/buoni-rinnova-3x4-premio-scheda-sintesi-TF312A261117",
     "https://buonielibretti.poste.it/depositi-supersmart/deposito-supersmart-pensione",
