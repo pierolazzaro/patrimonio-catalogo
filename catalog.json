@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "version": "2026-12-07",
-  "verified": "2026-12-07",
+  "version": "2026-12-14",
+  "verified": "2026-12-14",
   "notes": "Tassi annui lordi. Fonti: poste.it, buonielibretti.poste.it, postevita.poste.it, cdp.it. Solo dati pubblici dei prodotti: nessun dato personale.",
   "sources": [
     "https://www.cdp.it/internet/public/cms/documents/Avviso-in-GU-del-22-settembre-2026.pdf",
     "https://www.cdp.it/internet/public/cms/documents/Avviso-in-GU-del-29-settembre-2026.pdf",
     "https://www.media.poste.it/7de26f26-6fd7-420c-a44e-bcb938b11081/file/avviso-17novembre2026-buonorinnovaprima3x4premio",
     "https://risparmiopostaleonline.poste.it/rpol/pages/files/FI_Smart_adesionionline.pdf",
+    "https://www.media.poste.it/bf1c5294-cb2e-4c07-953d-6ce612c6c333/file/fi-libretto-smart-13novembre2026",
     "https://www.media.poste.it/2ddec4bf-3271-4ee0-ac80-a99db70e24fd/file/buoni-premium-4-anni-scheda-sintesi-TF004A261117",
     "https://www.media.poste.it/063fb346-ebb7-4bea-8d11-eff5764af050/file/fi-TF004A261117",
     "https://www.media.poste.it/cc87c26b-5e2d-4c11-99b7-844fa4ca1804/file/buoni-rinnova-3x4-premio-scheda-sintesi-TF312A261117",
@@ -62,9 +63,9 @@
       "what": "Accantonamento di 181 giorni sul Libretto Smart, riservato a chi ha l'Opzione Risparmio Smart.",
       "early": "Svincolabile in ogni momento, anche in parte, senza costi: capitale intatto, ma per le somme svincolate si riceve solo il tasso base (0,001%).",
       "guar": "Garantito dallo Stato (CDP).",
-      "req": "Libretto Smart intestato a una sola persona maggiorenne con Opzione Risparmio Smart attiva (si ottiene aprendo insieme Libretto Smart e Conto BancoPosta o Postepay Evolution; non disponibile per chi ha già un Libretto Smart a lui solo intestato). Minimo 500 €, multipli di 50 €, massimo 10.000 € per libretto.",
+      "req": "Libretto Smart intestato a una sola persona maggiorenne con Opzione Risparmio Smart attiva. Dal 15 novembre 2026 l'Opzione è aperta anche a chi ha già un Libretto Smart e un Conto BancoPosta a opzione (non Premium) o una Postepay Evolution intestati a lui da almeno sei mesi; resta possibile ottenerla aprendo insieme libretto e conto o carta. Vale per un solo libretto. Minimo 500 €, multipli di 50 €, massimo 10.000 € per libretto.",
       "taxText": "Interessi al 26%. Bollo 0,20% annuo sulle somme accantonate.",
-      "fit": "Il tasso più alto tra i Supersmart, ma solo per 6 mesi, fino a 10.000 € e con requisiti stretti: chi ha già un Libretto Smart di solito non può accedervi.",
+      "fit": "Il tasso più alto tra i Supersmart, ma solo per 6 mesi e fino a 10.000 €. Da novembre 2026 vi accede anche chi ha già libretto e conto BancoPosta o Postepay Evolution da almeno sei mesi.",
       "url": "https://buonielibretti.poste.it/depositi-supersmart/deposito-supersmart-plus"
     },
     {
